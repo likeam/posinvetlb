@@ -56,7 +56,7 @@ const Cart = ({
                   <h3 className="font-semibold font-urdu">{item.name}</h3>
                   <button
                     onClick={() => onRemoveItem(item.productId)}
-                    className="text-red-500 hover:text-red-700"
+                    className="text-red-600 hover:text-red-700"
                   >
                     <Trash2 className="w-4 h-4" />
                   </button>
