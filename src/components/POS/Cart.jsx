@@ -63,7 +63,7 @@ const Cart = ({
                 </div>
 
                 <div className="flex justify-between items-center">
-                  <span className="text-sm text-gray-600">
+                  <span className="text-sm text-gray-700">
                     {formatCurrency(item.price)} each
                   </span>
                   <div className="flex items-center gap-2">
