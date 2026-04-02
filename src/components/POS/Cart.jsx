@@ -42,7 +42,7 @@ const Cart = ({
         </div>
       </div>
 
-      <div className="flex-1 overflow-y-auto p-4">
+      <div className="flex-1 overflow-y-auto p-6">
         {cart.length === 0 ? (
           <div className="text-center text-gray-500 mt-10">
             <ShoppingCart className="w-16 h-16 mx-auto mb-4 opacity-50" />
