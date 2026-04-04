@@ -51,7 +51,7 @@ const Cart = ({
         ) : (
           <div className="space-y-3">
             {cart.map((item) => (
-              <div key={item.productId} className="border rounded-lg p-3">
+              <div key={item.productId} className="border rounded-lg p-4">
                 <div className="flex justify-between items-start mb-2">
                   <h3 className="font-semibold font-urdu">{item.name}</h3>
                   <button
